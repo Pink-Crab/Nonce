@@ -9,10 +9,10 @@ A minimal object-based wrapper around the WordPress Nonce API. Each `Nonce` inst
 ![GitHub contributors](https://img.shields.io/github/contributors/Pink-Crab/Nonce?label=Contributors)
 ![GitHub issues](https://img.shields.io/github/issues-raw/Pink-Crab/Nonce)
 
-[![WP 6.6 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_6.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_6.yaml)
-[![WP 6.7 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_7.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_7.yaml)
-[![WP 6.8 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_8.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_8.yaml)
 [![WP 6.9 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_9.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_9.yaml)
+[![WP 7.0 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_0.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_0.yaml)
+[![WP 7.1 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_1.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_1.yaml)
+[![WP 7.2 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_2.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_2.yaml)
 
 [![codecov](https://codecov.io/gh/Pink-Crab/Nonce/branch/master/graph/badge.svg?token=R3SB4WDL8Z)](https://codecov.io/gh/Pink-Crab/Nonce)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/Pink-Crab/Nonce/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/Pink-Crab/Nonce/?branch=master)
@@ -171,7 +171,7 @@ $restored->token() === $nonce->token(); // true
 ## Tested Against
 
 * PHP 8.0, 8.1, 8.2, 8.3 & 8.4
-* WP 6.6, 6.7, 6.8 & 6.9
+* WP 6.9, 7.0, 7.1 & 7.2
 * MySQL 8.4
 
 ## License
