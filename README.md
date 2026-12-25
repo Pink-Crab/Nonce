@@ -9,10 +9,10 @@ A minimal object-based wrapper around the WordPress Nonce API. Each `Nonce` inst
 ![GitHub contributors](https://img.shields.io/github/contributors/Pink-Crab/Nonce?label=Contributors)
 ![GitHub issues](https://img.shields.io/github/issues-raw/Pink-Crab/Nonce)
 
-[![WP 6.9 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_9.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_9.yaml)
-[![WP 7.0 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_0.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_0.yaml)
-[![WP 7.1 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_1.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_1.yaml)
-[![WP 7.2 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_2.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_2.yaml)
+[![WP 6.9 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_9.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_6_9.yaml)
+[![WP 7.0 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_0.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_0.yaml)
+[![WP 7.1 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_1.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_1.yaml)
+[![WP 7.2 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_2.yaml/badge.svg)](https://github.com/Pink-Crab/Nonce/actions/workflows/WP_7_2.yaml)
 
 [![codecov](https://codecov.io/gh/Pink-Crab/Nonce/branch/master/graph/badge.svg?token=R3SB4WDL8Z)](https://codecov.io/gh/Pink-Crab/Nonce)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/Pink-Crab/Nonce/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/Pink-Crab/Nonce/?branch=master)
@@ -170,7 +170,7 @@ $restored->token() === $nonce->token(); // true
 
 ## Tested Against
 
-* PHP 8.0, 8.1, 8.2, 8.3 & 8.4
+* PHP 8.2, 8.3 & 8.4
 * WP 6.9, 7.0, 7.1 & 7.2
 * MySQL 8.4
 
@@ -182,5 +182,6 @@ http://www.opensource.org/licenses/mit-license.html
 
 ## Change Log
 
+* 1.0.1 - Minimum PHP version is now 8.2. Tested against WP 6.9, 7.0, 7.1 & 7.2.
 * 1.0.0 - First stable release. Drop PHP 7.x, require PHP 8.0+. Modernise the tooling chain (PHPStan 2.x, PHPUnit 8|9, WPCS 3.x, `yoast/phpunit-polyfills` widened to include v4). Replace the single GitHub_CI workflow with the WP 6.6–6.9 matrix (PHP 8.0–8.4, `mysql:8.4`) using `codecov/codecov-action@v4`. Suppress the WP 6.8 `wp_is_block_theme` early-call notice in `tests/wp-config.php`. Swap the custom VCS-sourced `pinkcrab/phpunit-helpers` dev dep for the packaged `gin0115/wpunit-helpers`; migrate `Test_Nonce` accordingly (`Reflection::get_private_property` → `Objects::get_property`). Remove the `repositories` block and `object-calisthenics/phpcs-calisthenics-rules` from dev-deps. README reformatted to the shared lib template.
 * 0.1.0 - Created from part of PC Framework 0.1.0
